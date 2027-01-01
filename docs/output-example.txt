@@ -1,0 +1,5 @@
+$ python3 app.py ask "How many days of paid annual leave do employees get?"
+Leave policy: full-time employees receive 18 days of paid annual leave and 10 days of sick leave per year. [company_policy.txt:chunk-0] ...
+  - company_policy.txt chunk-0 score=0.4009
+  - company_policy.txt chunk-1 score=0.0378
+  - product_faq.txt chunk-0 score=0.0194
