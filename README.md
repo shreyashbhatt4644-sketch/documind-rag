@@ -1,4 +1,4 @@
-# RAG Document Q&A
+# DocuMind-RAG
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
